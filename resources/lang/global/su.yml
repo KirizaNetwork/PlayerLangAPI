@@ -1,0 +1,7 @@
+lang:
+  reset: "Basa anjeun parantos disetél deui"
+  set: "Basa anjeun parantos dirobah kana {lang}"
+  list: "Basa nu aya: {list}"
+  unknown: "Kode basa \"{code}\" teu kanyahoan. Aya: {list}"
+command:
+  players_only: "Paréntah ieu pikeun pamaén wungkul."

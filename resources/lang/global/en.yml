@@ -1,0 +1,7 @@
+lang:
+  reset: "Your language has been reset"
+  set: "Your language has been set to {lang}"
+  list: "Available languages: {list}"
+  unknown: "Unknown language code \"{code}\". Available: {list}"
+command:
+  players_only: "This command is for players only."

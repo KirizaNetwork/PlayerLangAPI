@@ -1,0 +1,7 @@
+lang:
+  reset: "Bahasa Anda telah diatur ulang"
+  set: "Bahasa Anda telah diatur ke {lang}"
+  list: "Bahasa yang tersedia: {list}"
+  unknown: "Kode bahasa \"{code}\" tidak dikenal. Tersedia: {list}"
+command:
+  players_only: "Perintah ini hanya untuk pemain."

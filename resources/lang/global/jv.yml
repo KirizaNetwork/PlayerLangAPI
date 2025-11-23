@@ -1,0 +1,7 @@
+lang:
+  reset: "Basanmu wis disetel maneh"
+  set: "Basanmu wis disetel dadi {lang}"
+  list: "Basa sing kasedhiya: {list}"
+  unknown: "Kode basa \"{code}\" ora dikenal. Kasedhiya: {list}"
+command:
+  players_only: "Perintah iki kanggo pemain wae."

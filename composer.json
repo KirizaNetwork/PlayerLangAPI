@@ -1,0 +1,41 @@
+{
+	"name": "kirizanetwork/playerlangapi",
+	"version": "1.0.0",
+	"description": "AcidIsland - Per-player language management API",
+	"type": "pocketmine-plugin",
+	"license": "MIT",
+	"autoload": {
+		"psr-0": {
+			"KirizaNetwork\\PlayerLangAPI\\": "src/"
+		}
+	},
+	"config": {
+		"platform": {
+			"php": "8.3.0"
+		}
+	},
+	"require-dev": {
+		"nethergamesmc/pocketmine-mp": "dev-experimental"
+	},
+	"replace": {
+		"nethergamesmc/pocketmine-mp": "*",
+		"pocketmine/pocketmine-mp": "*"
+	},
+	"repositories": [
+		{
+			"type": "path",
+			"url": ".\\..\\..\\KarsaMine-MP",
+			"options": {
+				"symlink": true
+			}
+		},
+		{
+			"type": "vcs",
+			"url": "https://github.com/poggit/libasynql"
+		}
+	],
+	"minimum-stability": "dev",
+	"require": {
+		"sof3/libasynql": "^4.2"
+	}
+}

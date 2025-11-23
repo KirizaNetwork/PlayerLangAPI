@@ -1,0 +1,8 @@
+name: PlayerLangAPI
+main: KirizaNetwork\PlayerLangAPI\PlayerLangAPI
+api: 5.0.0
+version: 1.0.0
+author: KirizaNetwork
+description: An API for managing player languages in KarsaMine server.
+softdepend:
+  - DEVirion
